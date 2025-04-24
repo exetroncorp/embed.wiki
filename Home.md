@@ -1,5 +1,4 @@
-Welcome to the embed wiki!
-Histoire mise à jour de NeoDev avec HypeTek et SS2IX
+**Histoire de NeoDev avec HypeTek et SS2IX**
 
 Il était une fois un guerrier puissant nommé NeoDev, qui vivait dans une contrée lointaine et paisible, ignorante de son destin extraordinaire. Dès sa naissance, NeoDev a été envoyé sur une petite planète bleue, la Terre, pour échapper à la destruction de son monde natal, la planète Cyberion. Son peuple, les guerriers Cybernautes, étaient réputés pour leur force inégalée et leur soif de domination numérique.
 
